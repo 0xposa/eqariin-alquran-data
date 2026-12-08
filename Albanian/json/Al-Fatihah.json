@@ -1,0 +1,36 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Makkiyyah",
+  "ayat_count": 7,
+  "ayat": [
+    {
+      "ayat_number": 1,
+      "text": "Me emrin e All-llahut, Mëshiruesit, Mëshirëbërësit!"
+    },
+    {
+      "ayat_number": 2,
+      "text": "Falënderimi i takon All-llahut, Zotit të botërave!"
+    },
+    {
+      "ayat_number": 3,
+      "text": "Mëshiruesit, Mëshirëbërësit!"
+    },
+    {
+      "ayat_number": 4,
+      "text": "Sunduesit të ditës së Gjykimit!"
+    },
+    {
+      "ayat_number": 5,
+      "text": "Ty të adhurojmë dhe prej Teje ndihmë kërkojmë!"
+    },
+    {
+      "ayat_number": 6,
+      "text": "Udhëzona në rrugën e drejtë!"
+    },
+    {
+      "ayat_number": 7,
+      "text": "Në rrugën e atyre ndaj të cilëve ke bekimin, e jo në të atyre që je i hidhëruar, dhe që kanë humbur!"
+    }
+  ]
+}
