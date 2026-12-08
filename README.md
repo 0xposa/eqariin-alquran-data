@@ -52,4 +52,4 @@ Found an error? That is exactly what this repository is for. Open an issue with 
 
 ## License & sources
 
-Each language folder contains a `SUMBER-DAN-LISENSI.md` with its source and license terms. The translations come from the [Tanzil](https://tanzil.net/trans/) project and are for **non-commercial use** under Tanzil's terms; the Arabic Quran text is CC BY 3.0. The EQariin JSON conversion and verification work is shared openly so anyone can re-verify every verse.
+These datasets are shared for **non-commercial use**; each translation remains under its own translator's and publisher's terms. The EQariin JSON conversion and verification work is shared openly so anyone can re-verify every verse.
