@@ -1,0 +1,36 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Makkiyyah",
+  "ayat_count": 7,
+  "ayat": [
+    {
+      "ayat_number": 1,
+      "text": "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux."
+    },
+    {
+      "ayat_number": 2,
+      "text": "Louange à Allah, Seigneur de l'univers."
+    },
+    {
+      "ayat_number": 3,
+      "text": "Le Tout Miséricordieux, le Très Miséricordieux,"
+    },
+    {
+      "ayat_number": 4,
+      "text": "Maître du Jour de la rétribution."
+    },
+    {
+      "ayat_number": 5,
+      "text": "C'est Toi [Seul] que nous adorons, et c'est Toi [Seul] dont nous implorons secours."
+    },
+    {
+      "ayat_number": 6,
+      "text": "Guide-nous dans le droit chemin,"
+    },
+    {
+      "ayat_number": 7,
+      "text": "le chemin de ceux que Tu as comblés de faveurs, non pas de ceux qui ont encouru Ta colère, ni des égarés."
+    }
+  ]
+}

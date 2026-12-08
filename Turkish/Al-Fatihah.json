@@ -1,0 +1,36 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Makkiyyah",
+  "ayat_count": 7,
+  "ayat": [
+    {
+      "ayat_number": 1,
+      "text": "Rahman ve Rahim olan Allah'ın adıyla:"
+    },
+    {
+      "ayat_number": 2,
+      "text": "Hamd, Alemlerin Rabbi Allah'a mahsustur."
+    },
+    {
+      "ayat_number": 3,
+      "text": "O Rahman ve Rahim'dir,"
+    },
+    {
+      "ayat_number": 4,
+      "text": "Din Gününün sahibidir."
+    },
+    {
+      "ayat_number": 5,
+      "text": "Ancak Sana kulluk eder ve yalnız Senden yardım dileriz."
+    },
+    {
+      "ayat_number": 6,
+      "text": "Bizi doğru yola eriştir."
+    },
+    {
+      "ayat_number": 7,
+      "text": "Nimete erdirdiğin kimselerin yoluna; gazaba uğrayanların, ya da sapıtanların yoluna değil."
+    }
+  ]
+}
