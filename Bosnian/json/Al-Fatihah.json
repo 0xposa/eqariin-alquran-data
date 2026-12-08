@@ -1,0 +1,36 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Makkiyyah",
+  "ayat_count": 7,
+  "ayat": [
+    {
+      "ayat_number": 1,
+      "text": "U ime Allaha, Milostivog, Samilosnog!"
+    },
+    {
+      "ayat_number": 2,
+      "text": "Tebe, Allaha, Gospodara svjetova, hvalimo,"
+    },
+    {
+      "ayat_number": 3,
+      "text": "Milostivog, Samilosnog,"
+    },
+    {
+      "ayat_number": 4,
+      "text": "Vladara Dana sudnjeg,"
+    },
+    {
+      "ayat_number": 5,
+      "text": "Tebi se klanjamo i od Tebe pomoć tražimo!"
+    },
+    {
+      "ayat_number": 6,
+      "text": "Uputi nas na Pravi put,"
+    },
+    {
+      "ayat_number": 7,
+      "text": "na Put onih kojima si milost Svoju darovao, a ne onih koji su protiv sebe srdžbu izazvali, niti onih koji su zalutali!"
+    }
+  ]
+}
