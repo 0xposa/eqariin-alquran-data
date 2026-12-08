@@ -30,7 +30,7 @@ More languages are coming — 101 to go.
 
 ## Format
 
-One JSON file per surah inside each language folder, named after the surah (e.g. `Al-Fatihah.json`):
+Each language folder has two subfolders: `json/` with one JSON file per surah, named after the surah (e.g. `Al-Fatihah.json`), and `xml/` with the complete source file `source.xml` (all 114 surahs in a single XML file) that the JSON files were built and verified from:
 
 ```json
 {
