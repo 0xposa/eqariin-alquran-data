@@ -23,6 +23,7 @@ Semua dataset Al-Qur'an di repositori ini berasal dari **Tanzil** (tanzil.net) â
 | 17 | Hindi | hi.farooq | Muhammad Farooq Khan and Muhammad Ahmed | 114 JSON + xml/source.xml |
 | 18 | Albanian | sq.ahmeti | Sherif Ahmeti | 114 JSON + xml/source.xml |
 | 19 | Malayalam | ml.abdulhameed | Cheriyamundam Abdul Hameed and Kunhi Mohammed Parappoor | 114 JSON + xml/source.xml |
+| 20 | Uzbek | uz.sodik | Muhammad Sodik Muhammad Yusuf | 114 JSON + xml/source.xml |
 
 Catatan:
 
