@@ -28,6 +28,7 @@ Semua dataset Al-Qur'an di repositori ini berasal dari **Tanzil** (tanzil.net) â
 | 22 | Tajik | tg.ayati | AbdolMohammad Ayati | 114 JSON + xml/source.xml |
 | 23 | Portuguese | pt.elhayek | Samir El-Hayek | 114 JSON + xml/source.xml |
 | 24 | Japanese | ja.japanese | Unknown | 114 JSON + xml/source.xml |
+| 25 | Somali | so.abduh | Mahmud Muhammad Abduh | 114 JSON + xml/source.xml |
 
 Catatan:
 
