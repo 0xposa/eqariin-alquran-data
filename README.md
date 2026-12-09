@@ -7,35 +7,36 @@ Open Quran datasets from **EQariin**, a multilingual Quran ecosystem built on on
 
 Every dataset here is a trusted **human** translation, converted to a clean JSON standard and **verified verse by verse** against its source before release. Anyone can download, check, and verify them — that is how these datasets stay trustworthy.
 
-## Languages — 21 of 113 released
+## Languages — 22 of 113 released
 
 | # | Language | Folder | Translation |
 |---|----------|--------|-------------|
-| 1 | Arabic | `Arabic/` | Madinah mushaf text (Uthmani) |
-| 2 | Bahasa Indonesia | `Bahasa Indonesia/` | Kementerian Agama RI |
-| 3 | English | `English/` | Saheeh International |
-| 4 | Urdu | `Urdu/` | Fateh Muhammad Jalandhry |
-| 5 | Bengali | `Bengali/` | Muhiuddin Khan |
-| 6 | Turkish | `Turkish/` | Diyanet İşleri Başkanlığı |
-| 7 | Persian | `Persian/` | Naser Makarem Shirazi |
-| 8 | French | `French/` | Muhammad Hamidullah |
-| 9 | Spanish | `Spanish/` | Raúl González Bórnez |
-| 10 | Russian | `Russian/` | Elmir Kuliev |
-| 11 | German | `German/` | Frank Bubenheim & Nadeem Elyas |
-| 12 | Chinese | `Chinese/` | Ma Jian (Simplified) |
-| 13 | Hausa | `Hausa/` | Abubakar Mahmoud Gumi |
-| 14 | Azerbaijani | `Azerbaijani/` | Alikhan Musayev |
-| 15 | Dutch | `Dutch/` | Fred Leemhuis |
-| 16 | Bosnian | `Bosnian/` | Besim Korkut |
-| 17 | Hindi | `Hindi/` | Muhammad Farooq Khan & Muhammad Ahmed |
-| 18 | Albanian | `Albanian/` | Sherif Ahmeti |
-| 19 | Uzbek | `Uzbek/` | Muhammad Sodik Muhammad Yusuf |
-| 20 | Swahili | `Swahili/` | Ali Muhsin Al-Barwani |
-| 21 | Tajik | `Tajik/` | AbdolMohammad Ayati |
+| 1 | Arabic | `Arabic - Saudi Arabia/` | Madinah mushaf text (Uthmani) |
+| 2 | Bahasa Indonesia | `Indonesian - Indonesia/` | Kementerian Agama RI |
+| 3 | English | `English - United Kingdom/` | Saheeh International |
+| 4 | Urdu | `Urdu - Pakistan/` | Fateh Muhammad Jalandhry |
+| 5 | Bengali | `Bengali - Bangladesh/` | Muhiuddin Khan |
+| 6 | Turkish | `Turkish - Türkiye/` | Diyanet İşleri Başkanlığı |
+| 7 | Persian | `Persian - Iran/` | Naser Makarem Shirazi |
+| 8 | French | `French - France/` | Muhammad Hamidullah |
+| 9 | Spanish | `Spanish - Spain/` | Raúl González Bórnez |
+| 10 | Russian | `Russian - Russia/` | Elmir Kuliev |
+| 11 | German | `German - Germany/` | Frank Bubenheim & Nadeem Elyas |
+| 12 | Chinese | `Chinese - China/` | Ma Jian (Simplified) |
+| 13 | Hausa | `Hausa - Nigeria/` | Abubakar Mahmoud Gumi |
+| 14 | Azerbaijani | `Azerbaijani - Azerbaijan/` | Alikhan Musayev |
+| 15 | Dutch | `Dutch - Netherlands/` | Fred Leemhuis |
+| 16 | Bosnian | `Bosnian - Bosnia and Herzegovina/` | Besim Korkut |
+| 17 | Hindi | `Hindi - India/` | Muhammad Farooq Khan & Muhammad Ahmed |
+| 18 | Albanian | `Albanian - Albania/` | Sherif Ahmeti |
+| 19 | Malayalam | `Malayalam - India/` | Cheriyamundam Abdul Hameed & Kunhi Mohammed Parappoor |
+| 20 | Uzbek | `Uzbek - Uzbekistan/` | Muhammad Sodik Muhammad Yusuf |
+| 21 | Swahili | `Swahili - Tanzania/` | Ali Muhsin Al-Barwani |
+| 22 | Tajik | `Tajik - Tajikistan/` | AbdolMohammad Ayati |
 
 Each language: **114 surahs, 6,236 ayat**, released only after a double verification against the source editions showed **0 differences**.
 
-More languages are coming — 92 to go.
+More languages are coming — 91 to go.
 
 ## Format
 
