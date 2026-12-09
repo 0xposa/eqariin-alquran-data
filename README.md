@@ -7,7 +7,7 @@ Open Quran datasets from **EQariin**, a multilingual Quran ecosystem built on on
 
 Every dataset here is a trusted **human** translation, converted to a clean JSON standard and **verified verse by verse** against its source before release. Anyone can download, check, and verify them — that is how these datasets stay trustworthy.
 
-## Languages — 31 of 113 released
+## Languages — 32 of 113 released
 
 | # | Language | Folder | Translation |
 |---|----------|--------|-------------|
@@ -42,10 +42,11 @@ Every dataset here is a trusted **human** translation, converted to a clean JSON
 | 29 | Amazigh | `Amazigh - Morocco/` | Ramdane At Mansour |
 | 30 | Sindhi | `Sindhi - Pakistan/` | Taj Mehmood Amroti |
 | 31 | Tamil | `Tamil - India/` | Jan Turst Foundation |
+| 32 | Tatar | `Tatar - Russia/` | Yakub Ibn Nugman |
 
 Each language: **114 surahs, 6,236 ayat**, released only after a double verification against the source editions showed **0 differences**.
 
-More languages are coming — 82 to go.
+More languages are coming — 81 to go.
 
 ## Format
 
