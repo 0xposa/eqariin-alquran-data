@@ -7,7 +7,7 @@ Open Quran datasets from **EQariin**, a multilingual Quran ecosystem built on on
 
 Every dataset here is a trusted **human** translation, converted to a clean JSON standard and **verified verse by verse** against its source before release. Anyone can download, check, and verify them — that is how these datasets stay trustworthy.
 
-## Languages — 27 of 113 released
+## Languages — 28 of 113 released
 
 | # | Language | Folder | Translation |
 |---|----------|--------|-------------|
@@ -38,10 +38,11 @@ Every dataset here is a trusted **human** translation, converted to a clean JSON
 | 25 | Somali | `Somali - Somalia/` | Mahmud Muhammad Abduh |
 | 26 | Romanian | `Romanian - Romania/` | George Grigore |
 | 27 | Bulgarian | `Bulgarian - Bulgaria/` | Tzvetan Theophanov |
+| 28 | Norwegian | `Norwegian - Norway/` | Einar Berg |
 
 Each language: **114 surahs, 6,236 ayat**, released only after a double verification against the source editions showed **0 differences**.
 
-More languages are coming — 86 to go.
+More languages are coming — 85 to go.
 
 ## Format
 
