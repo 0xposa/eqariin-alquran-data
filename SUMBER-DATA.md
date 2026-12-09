@@ -30,6 +30,7 @@ Semua dataset Al-Qur'an di repositori ini berasal dari **Tanzil** (tanzil.net) â
 | 24 | Japanese | ja.japanese | Unknown | 114 JSON + xml/source.xml |
 | 25 | Somali | so.abduh | Mahmud Muhammad Abduh | 114 JSON + xml/source.xml |
 | 26 | Romanian | ro.grigore | George Grigore | 114 JSON + xml/source.xml |
+| 27 | Bulgarian | bg.theophanov | Tzvetan Theophanov | 114 JSON + xml/source.xml |
 
 Catatan:
 
