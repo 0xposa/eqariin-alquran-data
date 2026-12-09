@@ -36,6 +36,7 @@ Semua dataset Al-Qur'an di repositori ini berasal dari **Tanzil** (tanzil.net) â
 | 30 | Sindhi | sd.amroti | Taj Mehmood Amroti | 114 JSON + xml/source.xml |
 | 31 | Tamil | ta.tamil | Jan Turst Foundation | 114 JSON + xml/source.xml |
 | 32 | Tatar | tt.nugman | Yakub Ibn Nugman | 114 JSON + xml/source.xml |
+| 33 | Uyghur | ug.saleh | Muhammad Saleh | 114 JSON + xml/source.xml |
 
 Catatan:
 
