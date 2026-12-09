@@ -32,6 +32,7 @@ Semua dataset Al-Qur'an di repositori ini berasal dari **Tanzil** (tanzil.net) â
 | 26 | Romanian | ro.grigore | George Grigore | 114 JSON + xml/source.xml |
 | 27 | Bulgarian | bg.theophanov | Tzvetan Theophanov | 114 JSON + xml/source.xml |
 | 28 | Norwegian | no.berg | Einar Berg | 114 JSON + xml/source.xml |
+| 29 | Amazigh | ber.mensur | Ramdane At Mansour | 114 JSON + xml/source.xml |
 
 Catatan:
 
