@@ -1,0 +1,36 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Makkiyyah",
+  "ayat_count": 7,
+  "ayat": [
+    {
+      "ayat_number": 1,
+      "text": "En el nombre de Al.lah, el Clementísimo, el Misericordiosísimo."
+    },
+    {
+      "ayat_number": 2,
+      "text": "La alabanza es para Dios, Señor de los mundos,"
+    },
+    {
+      "ayat_number": 3,
+      "text": "el Clementísimo con toda la Creación, el Misericordiosísimo con los creyentes,"
+    },
+    {
+      "ayat_number": 4,
+      "text": "Soberano del Día de la Recompensa."
+    },
+    {
+      "ayat_number": 5,
+      "text": "Solamente a Ti adoramos y solamente a Ti pedimos ayuda."
+    },
+    {
+      "ayat_number": 6,
+      "text": "Guíanos al camino recto,"
+    },
+    {
+      "ayat_number": 7,
+      "text": "el camino de aquellos a los que Tú has agraciado; no el de aquellos con los que Tú estás disgustado, ni el de los extraviados."
+    }
+  ]
+}

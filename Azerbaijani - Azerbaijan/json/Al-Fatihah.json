@@ -1,0 +1,36 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Makkiyyah",
+  "ayat_count": 7,
+  "ayat": [
+    {
+      "ayat_number": 1,
+      "text": "Mərhəmətli və Rəhmli Allahın adı ilə!"
+    },
+    {
+      "ayat_number": 2,
+      "text": "Həmd olsun aləmlərin Rəbbi Allaha,"
+    },
+    {
+      "ayat_number": 3,
+      "text": "Mərhəmətli və Rəhmliyə,"
+    },
+    {
+      "ayat_number": 4,
+      "text": "Haqq-hesab gününün Hökmdarına!"
+    },
+    {
+      "ayat_number": 5,
+      "text": "Biz yalnız Sənə ibadət edir və yalnız Səndən kömək diləyirik."
+    },
+    {
+      "ayat_number": 6,
+      "text": "Bizi doğru yola yönəlt –"
+    },
+    {
+      "ayat_number": 7,
+      "text": "nemət bəxş etdiyin şəxslərin yoluna, qəzəbə uğramışların və azmışların yoluna yox!"
+    }
+  ]
+}

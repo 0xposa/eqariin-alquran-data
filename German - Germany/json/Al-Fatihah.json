@@ -1,0 +1,36 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Makkiyyah",
+  "ayat_count": 7,
+  "ayat": [
+    {
+      "ayat_number": 1,
+      "text": "Im Namen Allahs, des Allerbarmers, des Barmherzigen."
+    },
+    {
+      "ayat_number": 2,
+      "text": "(Alles) Lob gehört Allah, dem Herrn der Welten,"
+    },
+    {
+      "ayat_number": 3,
+      "text": "dem Allerbarmer, dem Barmherzigen,"
+    },
+    {
+      "ayat_number": 4,
+      "text": "dem Herrscher am Tag des Gerichts."
+    },
+    {
+      "ayat_number": 5,
+      "text": "Dir allein dienen wir, und zu Dir allein flehen wir um Hilfe."
+    },
+    {
+      "ayat_number": 6,
+      "text": "Leite uns den geraden Weg,"
+    },
+    {
+      "ayat_number": 7,
+      "text": "den Weg derjenigen, denen Du Gunst erwiesen hast, nicht derjenigen, die (Deinen) Zorn erregt haben, und nicht der Irregehenden!"
+    }
+  ]
+}
